@@ -1,23 +1,657 @@
-h1{
-    color: red;
+
+/* FULL BLACK BACKGROUND */
+
+* {
+    box-sizing: border-box;
 }
 
-section{
-    min-height: 100vh;
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+    background-color: #000000 !important;
+    color: #ffffff !important;
+}
+/* Profile Section */
+
+#home h2 {
+    color: white !important;
 }
 
-.image{
-    height: 300px;
-    margin-bottom:30px ;
-    border-radius: 50px;
-    border: 2px solid rgb(138,131,131);
+#home .bi {
+    color: white !important;
+    fill: white !important;
 }
-#achievements .card-img-top {
+
+#home a {
+    color: white !important;
+}
+
+#home a:hover {
+    color: #cccccc !important;
+}
+
+/* ALL SECTIONS */
+
+section {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background-color: #000000 !important;
+}
+
+.navbar-brand,
+.nav-link {
+    color: #ffffff !important;
+}
+
+.nav-link:hover {
+    color: #aaaaaa !important;
+}
+
+/* ALL HEADINGS AND PARAGRAPHS */
+
+h1, h2, h3, h4, h5, h6, p, label {
+    color: #ffffff !important;
+}
+
+/* Skills Progress Bar */
+
+#skills .progress {
+    background-color: #333333 !important;
+    height: 12px;
+    border-radius: 20px;
+}
+
+#skills .progress-bar {
+    background-color: #007bff !important;
+    border-radius: 20px;
+}
+
+/* Skills Heading */
+
+#skills h4 {
+    color: white !important;
+}
+
+/* Skills Section Title */
+
+#skills h2 {
+    color: white !important;
+}
+/* BUTTONS */
+
+.btn {
+    background-color: transparent !important;
+    color: #ffffff !important;
+    border: 2px solid #ffffff !important;
+    border-radius: 30px !important;
+}
+
+.btn:hover {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+}
+
+/* ICONS */
+
+svg, .bi {
+    color: #ffffff !important;
+    fill: currentColor;
+}
+
+/* CARDS */
+
+.card {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+    border: 1px solid #ffffff !important;
+}
+
+/* PROJECT BOXES */
+
+#project .border {
+    border-color: #ffffff !important;
+}
+
+/* CONTACT FORM */
+
+#contact input,
+#contact textarea {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+    border: 1px solid #ffffff !important;
+}
+
+#contact input::placeholder,
+#contact textarea::placeholder {
+    color: #aaaaaa !important;
+}
+
+/* SKILLS PROGRESS */
+
+.progress {
+    background-color: #333333 !important;
+}
+
+.progress-bar {
+    background-color: #ffffff !important;
+}
+
+/* LINKS */
+
+a {
+    color: #ffffff;
+}
+
+a:hover {
+    color: #cccccc;
+}
+
+
+/* Achievements Section */
+
+#acheivements .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+#acheivements .col {
+    display: flex;
+    justify-content: center;
+}
+
+#acheivements .card {
+    width: 300px !important;
+    height: 380px !important;
+    background-color: #000 !important;
+    color: white !important;
+    border: 1px solid white !important;
+    display: flex;
+    flex-direction: column;
+}
+
+/* All Images Same Size */
+
+#acheivements .card img {
+    width: 100%;
+    height: 200px !important;
+    object-fit: contain;
+    padding: 10px;
+}
+
+/* Card Content */
+
+
+/* Achievements - All Cards in One Row */
+
+#acheivements .row {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    margin: 30px auto;
+}
+
+#acheivements .row > div {
+    flex: 0 0 300px;
+    width: 300px;
+    max-width: 300px;
+}
+
+#acheivements .card {
+    width: 100% !important;
+    height: 380px !important;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+    #acheivements .row {
+        flex-wrap: wrap !important;
+    }
+}
+
+/* =================================
+   GLOBAL RESPONSIVE SETTINGS
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background: #000 !important;
+    color: #fff !important;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+section {
+    width: 100%;
+    padding: 50px 20px;
+    background: #000 !important;
+    color: white !important;
+    scroll-margin-top: 70px;
+}
+
+h1, h2, h3, h4, h5, h6, p, label {
+    color: white !important;
+}
+
+/* =================================
+   NAVBAR
+================================= */
+
+.navbar {
+    background: #000 !important;
+    padding: 12px 20px;
+}
+
+.navbar-brand,
+.nav-link {
+    color: white !important;
+}
+
+.nav-link:hover {
+    color: #aaa !important;
+}
+
+.navbar-toggler {
+    border: 1px solid white !important;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* =================================
+   HOME SECTION
+================================= */
+
+#home {
+    padding-top: 100px;
+}
+
+#home .container {
+    max-width: 1100px;
+}
+
+#home .row {
+    align-items: center;
+}
+
+#home .col {
+    min-width: 0;
+}
+
+#home h2 {
+    font-size: clamp(25px, 4vw, 40px);
+}
+
+#home p {
+    line-height: 1.8;
+    text-align: justify;
+}
+
+#home svg {
+    color: white;
+    fill: white;
+}
+
+/* =================================
+   SKILLS SECTION
+================================= */
+
+#skills .row {
+    width: 100%;
+    margin: auto;
+}
+
+#skills .progress {
+    height: 12px;
+    background: #333 !important;
+    border-radius: 20px;
+}
+
+#skills .progress-bar {
+    background: #007bff !important;
+    border-radius: 20px;
+}
+
+/* =================================
+   ACHIEVEMENTS SECTION
+================================= */
+
+#acheivements .container {
+    max-width: 1100px;
+}
+
+#acheivements .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin: 30px 0;
+}
+
+#acheivements .row > div {
+    flex: 1 1 280px;
+    max-width: 320px;
+    min-width: 0;
+    display: flex;
+    padding: 0;
+}
+
+#acheivements .card {
+    width: 100% !important;
+    height: 360px;
+    background: #000 !important;
+    color: white !important;
+    border: 1px solid white !important;
+    display: flex;
+    flex-direction: column;
+}
+
+#acheivements .card img {
     width: 100%;
     height: 200px;
-    object-fit: cover;
-    padding: 8px;
+    object-fit: contain;
+    padding: 10px;
 }
-#achievements .card {
-    height: 100%;
+
+#acheivements .card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* =================================
+   PROJECT SECTION
+================================= */
+
+#project > .d-flex {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 25px;
+    max-width: 1150px;
+    margin: 30px auto;
+}
+
+#project > .d-flex > .col {
+    flex: 1 1 280px;
+    max-width: 330px;
+    min-width: 0;
+    margin: 0;
+    border-color: white !important;
+    border-radius: 12px;
+}
+
+#project img {
+    max-width: 100%;
+    height: 160px !important;
+    object-fit: contain;
+}
+
+#project p {
+    line-height: 1.7;
+}
+
+/* =================================
+   INTERNSHIP SECTION
+================================= */
+
+#intenship .row {
+    justify-content: center;
+}
+
+#intenship .col {
+    max-width: 600px;
+    text-align: center;
+}
+
+#intenship img {
+    max-width: 100%;
+    width: 350px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* =================================
+   CONTACT SECTION
+================================= */
+
+#contact .container {
+    max-width: 650px;
+}
+
+#contact .row {
+    justify-content: center;
+}
+
+#contact .col-4 {
+    width: 100%;
+    max-width: 500px;
+    flex: 0 0 100%;
+    border-color: white !important;
+}
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    background: #111 !important;
+    color: white !important;
+    border: 1px solid white !important;
+    padding: 12px;
+}
+
+#contact input::placeholder,
+#contact textarea::placeholder {
+    color: #aaa;
+}
+
+/* =================================
+   BUTTONS
+================================= */
+
+.btn {
+    color: white !important;
+    border-color: white !important;
+}
+
+.btn:hover {
+    background: white !important;
+    color: black !important;
+}
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+    section {
+        padding: 40px 15px;
+    }
+
+    #home {
+        padding-top: 90px;
+    }
+
+    #home .row {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #home .col {
+        width: 100%;
+    }
+
+    #acheivements .row > div {
+        flex: 1 1 250px;
+    }
+
+    #project > .d-flex > .col {
+        flex: 1 1 250px;
+    }
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 480px) {
+
+    section {
+        padding: 30px 12px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    h4 {
+        font-size: 19px;
+    }
+
+    #home {
+        padding-top: 80px;
+    }
+
+    #home p {
+        font-size: 14px;
+    }
+
+    #skills .row {
+        margin: 0 !important;
+    }
+
+    #acheivements .row > div {
+        flex: 0 0 100%;
+        max-width: 320px;
+    }
+
+    #project > .d-flex {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #project > .d-flex > .col {
+        width: 100%;
+        max-width: 350px;
+        flex: 0 0 auto;
+    }
+
+    #contact .col-4 {
+        padding: 25px !important;
+    }
+
+    #intenship img {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    button {
+        max-width: 100%;
+    }
+}
+.home {
+    background-color: black;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.home-content {
+    text-align: center;
+}
+
+.home-content h1 {
+    color: white;
+}
+header {
+    background-color: #000;
+}
+
+.navbar {
+    background-color: #000;
+}
+
+.navbar a {
+    color: white;
+}
+
+.navbar a:hover {
+    color: #0d6efd;
+}
+
+/* NAVBAR BLACK BACKGROUND */
+
+.navbar {
+    background-color: #000000 !important;
+    background: #000000 !important;
+    border-bottom: 1px solid #333333;
+}
+
+/* Navbar Brand */
+
+.navbar .navbar-brand {
+    color: #ffffff !important;
+}
+
+/* Navbar Links */
+
+.navbar .nav-link {
+    color: #ffffff !important;
+}
+
+/* Hover Effect */
+
+.navbar .nav-link:hover {
+    color: #aaaaaa !important;
+}
+
+/* Active Link */
+
+.navbar .nav-link.active {
+    color: #ffffff !important;
+}
+
+/* Mobile Toggle Button */
+
+.navbar .navbar-toggler {
+    border: 1px solid #ffffff !important;
+}
+
+.navbar .navbar-toggler-icon {
+    filter: invert(1);
 }
